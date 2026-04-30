@@ -1,0 +1,365 @@
+.dashboard {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 32px;
+  padding: 40px 0;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.dashboard-content {
+  min-height: calc(100vh - 200px);
+}
+
+.section {
+  background: white;
+  padding: 36px;
+  border-radius: 8px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.section h2 {
+  margin-bottom: 0;
+  color: var(--text-dark);
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+.post-job-btn {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-color) 100%);
+  color: white;
+  padding: 10px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.25s ease;
+  display: inline-block;
+  font-size: 0.9rem;
+}
+
+.post-job-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.no-jobs-container {
+  text-align: center;
+  padding: 60px 40px;
+  background: white;
+  border-radius: 8px;
+  border: 2px dashed var(--border-color);
+}
+
+.no-jobs-container p {
+  color: var(--text-muted);
+  font-size: 1rem;
+  margin-bottom: 24px;
+  font-weight: 500;
+}
+
+.jobs-list,
+.applications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.job-item,
+.application-item {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease;
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--primary-color);
+}
+
+.job-item:hover,
+.application-item:hover {
+  background: var(--lighter-bg);
+  box-shadow: var(--shadow-md);
+  border-left-color: var(--secondary-color);
+}
+
+.job-item h3,
+.application-item h3,
+.application-item h4 {
+  color: var(--primary-color);
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.job-item p,
+.application-item p {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin: 3px 0;
+}
+
+.delete-btn,
+.remove-btn {
+  background-color: var(--danger-color);
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.delete-btn:hover,
+.remove-btn:hover {
+  background-color: #c0392b;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.status-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.accept-btn,
+.reject-btn {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.85rem;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.accept-btn {
+  background-color: var(--success-color);
+  color: white;
+}
+
+.accept-btn:hover {
+  background-color: #229954;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.reject-btn {
+  background-color: var(--danger-color);
+  color: white;
+}
+
+.reject-btn:hover {
+  background-color: #c0392b;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.status-pending {
+  color: var(--warning-color);
+  font-weight: 600;
+}
+
+.status-accepted {
+  color: var(--success-color);
+  font-weight: 600;
+}
+
+.status-rejected {
+  color: var(--danger-color);
+  font-weight: 600;
+}
+
+.job-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.job-form .form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.job-form label {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--text-dark);
+}
+
+.job-form input,
+.job-form select,
+.job-form textarea {
+  padding: 12px 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: var(--lighter-bg);
+}
+
+.job-form input:focus,
+.job-form select:focus,
+.job-form textarea:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(10, 102, 194, 0.1);
+}
+
+.job-form button {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+  color: white;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.job-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(10, 102, 194, 0.3);
+}
+
+.saved-jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.saved-job-card {
+  position: relative;
+}
+
+.saved-job-card .remove-btn {
+  width: 100%;
+  margin-top: 10px;
+}
+
+@media (max-width: 1024px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard {
+    padding: 20px 0;
+    gap: 20px;
+  }
+
+  .section {
+    padding: 20px;
+  }
+
+  .job-item,
+  .application-item {
+    flex-direction: column;
+    align-items: start;
+    gap: 15px;
+  }
+
+  .status-buttons {
+    width: 100%;
+  }
+
+  .status-buttons button {
+    flex: 1;
+  }
+
+  .saved-jobs-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-header {
+    align-items: stretch;
+  }
+
+  .post-job-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* Dark mode styles */
+html.dark-mode .section {
+  background: #262626;
+  border-color: #404040;
+}
+
+html.dark-mode .section h2 {
+  color: #ffffff;
+}
+
+html.dark-mode .post-job-btn {
+  background: linear-gradient(135deg, #0860d6 0%, #067cfd 100%);
+}
+
+html.dark-mode .post-job-btn:hover {
+  box-shadow: 0 4px 12px rgba(103, 213, 255, 0.3);
+}
+
+html.dark-mode .no-jobs-container {
+  background: #2a2a2a;
+  border-color: #404040;
+}
+
+html.dark-mode .no-jobs-container p {
+  color: #c0c0c0;
+}
+
+html.dark-mode .job-item,
+html.dark-mode .application-item {
+  background: #2a2a2a;
+}
+
+html.dark-mode .job-item h4,
+html.dark-mode .application-item h4 {
+  color: #ffffff;
+}
+
+html.dark-mode .job-item p,
+html.dark-mode .application-item p {
+  color: #c0c0c0;
+}
+
+html.dark-mode .job-form label {
+  color: #e0e0e0;
+}
+
+html.dark-mode .job-form input,
+html.dark-mode .job-form select,
+html.dark-mode .job-form textarea {
+  background-color: #2a2a2a;
+  color: #f5f5f5;
+  border-color: #404040;
+}
+
+html.dark-mode .job-form input::placeholder,
+html.dark-mode .job-form textarea::placeholder {
+  color: #808080;
+}
+
+html.dark-mode .job-form button {
+  background: linear-gradient(135deg, #0860d6 0%, #067cfd 100%);
+}
+
+html.dark-mode .job-form button:hover {
+  box-shadow: 0 6px 16px rgba(103, 213, 255, 0.3);
+}

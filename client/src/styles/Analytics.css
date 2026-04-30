@@ -1,0 +1,367 @@
+.analytics-container {
+  padding: 32px;
+}
+
+.analytics-container h2 {
+  margin-bottom: 32px;
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.stat-card {
+  background: white;
+  padding: 28px;
+  border-radius: 8px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  transition: all 0.25s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary-color);
+}
+
+.stat-icon {
+  font-size: 2.4rem;
+}
+
+.stat-content {
+  flex: 1;
+}
+
+.stat-value {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-bottom: 6px;
+}
+
+.stat-label {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.analytics-section {
+  background: white;
+  padding: 28px;
+  border-radius: 8px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+  margin-bottom: 25px;
+}
+
+.analytics-section h3 {
+  margin-bottom: 20px;
+  color: var(--text-dark);
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.status-breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.status-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.status-bar {
+  flex: 1;
+  height: 30px;
+  background: var(--light-bg);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.status-bar-fill {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 10px;
+  color: white;
+  font-weight: 600;
+  font-size: 0.8rem;
+}
+
+.status-bar-fill.pending {
+  width: 40%;
+  background: linear-gradient(90deg, #f39c12, #f1c40f);
+}
+
+.status-bar-fill.accepted {
+  width: 35%;
+  background: linear-gradient(90deg, #31a24c, #2ecc71);
+}
+
+.status-bar-fill.rejected {
+  width: 25%;
+  background: linear-gradient(90deg, #e74c3c, #c0392b);
+}
+
+.status-info {
+  display: flex;
+  flex-direction: column;
+  min-width: 150px;
+}
+
+.status-name {
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.status-count {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.top-jobs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.top-job-item {
+  background: var(--light-bg);
+  padding: 15px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  transition: all 0.3s ease;
+}
+
+.top-job-item:hover {
+  background: var(--border-color);
+}
+
+.rank {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  min-width: 40px;
+}
+
+.job-info {
+  flex: 1;
+}
+
+.job-title {
+  font-weight: 600;
+  color: var(--text-dark);
+  display: block;
+  margin-bottom: 3px;
+}
+
+.job-applications {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.applications-badge {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.recent-applications {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.application-item {
+  background: var(--light-bg);
+  padding: 15px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-left: 4px solid var(--primary-color);
+}
+
+.applicant-info {
+  flex: 1;
+}
+
+.applicant-name {
+  font-weight: 600;
+  color: var(--text-dark);
+  display: block;
+  margin-bottom: 3px;
+}
+
+.applicant-email {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.application-details {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: right;
+}
+
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.status-badge.status-pending {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.status-badge.status-accepted {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.status-badge.status-rejected {
+  background-color: #fee2e2;
+  color: #7f1d1d;
+}
+
+@media (max-width: 768px) {
+  .analytics-container {
+    padding: 15px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stat-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .top-job-item,
+  .application-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .application-details {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+/* Dark mode styles */
+html.dark-mode .analytics-container h2 {
+  color: #ffffff;
+}
+
+html.dark-mode .stat-card {
+  background: #262626;
+  border-color: #404040;
+}
+
+html.dark-mode .stat-card:hover {
+  border-color: #67d5ff;
+}
+
+html.dark-mode .stat-value {
+  color: #67d5ff;
+}
+
+html.dark-mode .stat-label {
+  color: #999999;
+}
+
+html.dark-mode .analytics-section {
+  background: #262626;
+  border-color: #404040;
+}
+
+html.dark-mode .analytics-section h3 {
+  color: #ffffff;
+}
+
+html.dark-mode .status-label {
+  color: #c0c0c0;
+}
+
+html.dark-mode .status-count {
+  color: #999999;
+}
+
+html.dark-mode .status-name {
+  color: #e0e0e0;
+}
+
+html.dark-mode .top-job-item {
+  background: #2a2a2a;
+}
+
+html.dark-mode .job-name {
+  color: #67d5ff;
+}
+
+html.dark-mode .job-applications {
+  color: #999999;
+}
+
+html.dark-mode .applications-badge {
+  background: linear-gradient(135deg, #0860d6 0%, #067cfd 100%);
+}
+
+html.dark-mode .application-item {
+  background: #2a2a2a;
+  border-left-color: #67d5ff;
+}
+
+html.dark-mode .applicant-name {
+  color: #ffffff;
+}
+
+html.dark-mode .applicant-email {
+  color: #999999;
+}
+
+html.dark-mode .status-badge {
+  background-color: #404040;
+  color: #e0e0e0;
+}
+
+html.dark-mode .status-badge.status-pending {
+  background-color: rgba(255, 193, 7, 0.2);
+  color: #ffd700;
+}
+
+html.dark-mode .status-badge.status-accepted {
+  background-color: rgba(76, 175, 80, 0.2);
+  color: #52c41a;
+}
+
+html.dark-mode .status-badge.status-rejected {
+  background-color: rgba(244, 67, 54, 0.2);
+  color: #ff6b6b;
+}
